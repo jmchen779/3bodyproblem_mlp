@@ -1,5 +1,3 @@
-"""Everything about the inputs: paths, classes, excluded columns, loading, locked splits and feature sets.
-Imported by train.py and evaluate.py; does nothing when run on its own."""
 import json
 import os
 
