@@ -1,9 +1,3 @@
-"""Train multinomial logistic regression + a tuned MLP on each feature set, using only the grid.
-Selection is by validation macro-F1. The off-grid test set is never read here: evaluate.py scores it
-after every model is fixed.
-
-Usage: python train.py [feature_set ...]        (default: all four)
-Writes outputs/<feature_set>/{scaler.joblib, logreg.joblib, mlp.pt, train_report.json} and outputs/split_indices.*"""
 import itertools
 import json
 import os
