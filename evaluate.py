@@ -1,12 +1,3 @@
-"""Score the trained models and write every result table and figure. Fast: no training.
-  1. Accuracy / macro-F1 on val, the held-out grid blocks, and the 2,000-run off-grid test set
-     (vs the single-run label and vs the K=5 majority label), plus trajectory-vs-IC on the same rows.
-  2. Chaos ceiling (plug-in and leave-one-out) from the K=5 ensemble, accuracy by agreement level,
-     and calibration of the softmax against the vote fractions.
-  3. Mardling-Aarseth (MA) analytical baseline vs the models, as Survived-vs-not.
-
-Usage: python evaluate.py [--no-plots]
-Writes outputs/evaluation.json, outputs/RESULTS.md, outputs/<fs>/*_softmax_*.csv and outputs/figures/."""
 import json
 import os
 import sys
